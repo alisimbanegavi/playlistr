@@ -50,7 +50,7 @@ uvicorn app:app --reload --port 8000
 
 Environment variables (all optional):
 - `ALLOWED_ORIGINS`: a comma-separated CORS allow list. Defaults to `http://localhost:3000`.
-- `PLAYLISTR_MAX_TRACKS`: the track limit per playlist. Defaults to 150.
+- `PLAYLISTR_MAX_TRACKS`: the track limit per playlist. Defaults to 300.
 
 Vercel deploys it with zero configuration: it finds `app` in `app.py`.
 

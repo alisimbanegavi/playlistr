@@ -27,7 +27,7 @@ from youtube.search import _parse_iso_duration, match_track
 
 log = logging.getLogger(__name__)
 
-MAX_TRACKS = int(os.getenv("PLAYLISTR_MAX_TRACKS", "150"))
+MAX_TRACKS = int(os.getenv("PLAYLISTR_MAX_TRACKS", "300"))
 VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 YOUTUBE_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be", "www.youtu.be"}
 TOPIC_SUFFIX = " - Topic"
