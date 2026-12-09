@@ -1,2 +1,4 @@
 -r requirements.txt
 pytest>=8
+uvicorn>=0.30          # run app.py locally
+httpx>=0.27            # FastAPI TestClient
