@@ -1,0 +1,20 @@
+# Secrets / credentials
+.env
+oauth.json
+browser.json
+cookies.txt
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Outputs
+/downloads
+*.zip
+review*.json
+
+# OS / misc
+.DS_Store
+dump.rdb

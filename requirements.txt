@@ -1,0 +1,8 @@
+# System dependencies (not pip): ffmpeg, and a JS runtime such as Deno for yt-dlp's YouTube support.
+python-dotenv>=1.2
+requests>=2.32
+regex>=2025.1
+isodate>=0.7          # only for the optional YouTube Data API search source
+music-tag>=0.4.3
+yt-dlp[default]>=2026.12.6   # [default] pulls in yt-dlp-ejs, the YouTube challenge solver; keep both current
+ytmusicapi>=1.12
